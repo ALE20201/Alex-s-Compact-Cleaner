@@ -1,0 +1,22 @@
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\bin\Release\net8.0-windows\Alex's Compact Cleaner.exe
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\bin\Release\net8.0-windows\Alex's Compact Cleaner.deps.json
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\bin\Release\net8.0-windows\Alex's Compact Cleaner.runtimeconfig.json
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\bin\Release\net8.0-windows\Alex's Compact Cleaner.dll
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\bin\Release\net8.0-windows\Alex's Compact Cleaner.pdb
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\bin\Release\net8.0-windows\System.CodeDom.dll
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\bin\Release\net8.0-windows\System.Management.dll
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\bin\Release\net8.0-windows\runtimes\win\lib\net8.0\System.Management.dll
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.csproj.AssemblyReference.cache
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex_s_Compact_Cleaner.Form1.resources
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex_s_Compact_Cleaner.Properties.Resources.resources
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.csproj.GenerateResource.cache
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.AssemblyInfoInputs.cache
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.AssemblyInfo.cs
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.csproj.CoreCompileInputs.cache
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's C.FF2A472F.Up2Date
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.dll
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\refint\Alex's Compact Cleaner.dll
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.pdb
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\Alex's Compact Cleaner.genruntimeconfig.cache
+E:\Projects\Alex's Compact Cleaner\Alex's Compact Cleaner\obj\Release\net8.0-windows\ref\Alex's Compact Cleaner.dll

@@ -1,0 +1,7 @@
+C:\Users\alexd\OneDrive\Escritorio\ACC\Alex's Compact Cleaner.pdb
+C:\Users\alexd\OneDrive\Escritorio\ACC\D3DCompiler_47_cor3.dll
+C:\Users\alexd\OneDrive\Escritorio\ACC\PenImc_cor3.dll
+C:\Users\alexd\OneDrive\Escritorio\ACC\PresentationNative_cor3.dll
+C:\Users\alexd\OneDrive\Escritorio\ACC\vcruntime140_cor3.dll
+C:\Users\alexd\OneDrive\Escritorio\ACC\wpfgfx_cor3.dll
+C:\Users\alexd\OneDrive\Escritorio\ACC\Alex's Compact Cleaner.exe

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "ggsrlsAXISM=",
+  "success": true,
+  "projectFilePath": "E:\\Projects\\Alex's Compact Cleaner\\Alex's Compact Cleaner\\Alex's Compact Cleaner.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alexd\\.nuget\\packages\\system.codedom\\10.0.9\\system.codedom.10.0.9.nupkg.sha512",
+    "C:\\Users\\alexd\\.nuget\\packages\\system.management\\10.0.9\\system.management.10.0.9.nupkg.sha512",
+    "C:\\Users\\alexd\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.28\\microsoft.windowsdesktop.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\alexd\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.28\\microsoft.netcore.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\alexd\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.28\\microsoft.aspnetcore.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\alexd\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.28\\microsoft.netcore.app.host.win-x64.8.0.28.nupkg.sha512"
+  ],
+  "logs": []
+}
